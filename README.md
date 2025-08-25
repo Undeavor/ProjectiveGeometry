@@ -1,0 +1,31 @@
+- Introduction
+    - Le sujet choisi se concentre sur l'aspect théorique de la géométrie projective afin de l'appliquer à un cas d'infographie utilisé au quotidien appelé le redressement d'image.
+- Positionnement thématique 
+    - MATHEMATIQUES (Géométrie), MATHEMATIQUES (Algèbre), INFORMATIQUE(Informatique pratique)
+- Mots-clés 
+    - espaces projectifs
+    - repères projectifs
+    - Coordonnées homogènes 
+    - Homographies 
+    - Rétro-Transformation 
+- Bibliographie commentée 
+    - L'étude du changement de perspective en infographie tridimensionnelle, notamment utilisé en vision par ordinateur, puise ses sources dans une géométrie projective se distinguant par ses axiomes et modélisant les notions intuitives de perspective et d'horizon. En effet, les transformations affines du plan ne permettent pas le changement de perspective dans une photographie d'une scène en trois dimensions, il est alors nécessaire de définir une nouvelle classe de transformations pour y parvenir. La question est de caractériser ce genre particulier de transformations et de proposer une implémentation d'un changement de perspective.
+    - [1] L'introduction des homographies, transformations projectives, nécessite la caractérisation d'un espace projectif, naturellement défini à l'aide des outils d'algèbre linéaire au programme. La manipulation de tels espaces s'effectue à l'aide de coordonnées homogènes permettant le passage entre plan projectif et plan affine. Néanmoins, des limitations concernant l'utilisation de telles manoeuvres interviennent: il s'agit de comprendre quelles informations sont nécessaires à la construction de telles homographies. Cela nous amène à établir une nouvelle caractérisation des homographies par la conservation du birapport, l'invariant canonique de la géométrie projective. Ainsi on obtient la condition sine qua non pour déterminer l'homographie voulue: c'est-à-dire la donnée de deux quadruplets, chacun représentant un repère projectif, dont les vecteurs sont trois à trois non coplanaires. 
+    - [2] S'ensuit l'implémentation de telles transformations et l'apparition de problèmes pratiques liés à la discrétisation de l'information. L'application directe de l'homographie amenant à un perte d'information, le caractère bijectif de telles transformations permet l'application de la réciproque sur l'image résultante pour en déduire les images réciproques et enfin aboutir à l'obtention de la totalité de l'information voulue.
+- Problématique retenue 
+    - Il s'agit d'étudier la possibilité du changement de perspective au sein d'une image via l'étude algébrique de la géométrie projective 
+    - Comment faire face à la perspective en infographie tridimensionelle?   
+- Objectifs du TIPE du Candidat 
+    - Je me propose: 
+        - d'étudier la de la géométrie projective afin d'aboutir à une caractérisation précisément les homographies 
+        - d'explorer mathématiquement en détails quelques applications pratiques d'infographie
+- Références bilbiographiques
+    - [1] https://njacon.perso.math.cnrs.fr/jacon_Geometrieproj.pdf   
+    - [2] https://www.imo.universite-paris-saclay.fr/~bruno.duchesne/enseignement/visualisation_3D/géométrie-projective.html 
+    - [3] Richard Szeliski : Computer Vision: Algorithms and Applications, 2nd ed. 2022, The University of Washington
+    - R. Hartley, A. Zisserman : Multiple View Geometry in Computer Vision, Cambridge University Press 2000.
+    - O. Faugeras, Q. T. Luong, T. Papadopoulou : The Geometry of Multiple Images, MIT Press 2001.
+    - https://wcours.gel.ulaval.ca/GIF4105/
+    - https://browncsci1290.github.io/webpage/projects/panorama/
+    - 
+- 
