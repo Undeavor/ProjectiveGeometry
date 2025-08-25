@@ -1,0 +1,23 @@
+Lors d'une visite de musée, j'ai eu la chance de prendre en photo un magnifique tableau. Bien après, je me rends compte que l'angle sous lequel la photo est prise, est loin d'etre parfait. En considérant que tous les éléments du tableau sont présents sur la photo, puis-je reconstituer une vue de face avec une vue de biais ?
+Plus généralement, comment faire face à la perspective en infographie ?
+En listant les différentes transformations possibles, il apparait que les plus intuitives ne correspondent pas à nos attentes. En effet, bien qu'elles conservent l'alignement, elles conservent aussi le parallélisme. Or, ici, on a par exemple le cadre du tableau, que l'on sait rectangulaire, aura des côtés opposés parallèles une fois la transformation effectuée. Néanmoins, ceux-ci s'intersectent clairement, si prolongées sur la photo originale.
+Il faut alors trouver un moyen de garder une représentation du point d'intersection qui semble disparaitre dans l'image finale. Pour cela, on considère une extension de R^2 appelé le plan projectif. Constitué des droites vectorielles de R^3, c'est formellement le quotient de \R^3 tiré de zéro avec la relation d'équivalence de colinéarité. On le nomme usuellement RP^2 ou P^2(R).  
+On fixe alors un plan "standard" dans l'espace, ici d'équation z = 1, qui modélise \R^2. On peut alors passer de \R^2 à P^2 et vice-versa avec les applications suivantes : 
+chaque vecteur de \R^2 est associé la classe d'équivalence du vecteur homogène (x: y: 1), notée [x: y: 1], représentant la droite vectorielle passant par (x, y, 1).
+pour chaque droite vectorielle, est associée le représentant ayant une altitude z égale à 1. S'il n'en possède pas, le passage dans \R^2 n'est pas défini, on dit alors que le point est à l'infini.
+( on peut refaire toutes les transformations linéaires avec des homographies )
+( homographie = transformation projective ) 
+( classification des transformations projectives en catégories. )
+Pour chaque fonction linéaire bijective de l'espace ( pourquoi on prends des applications linéaires de l'espace, ca sort d'où ? En tout cas ca préserve les droites donc on a bien une application qui à une classe associe une unique classe : faut aussi considérer des ), on lui associe une application projective f tilde qui à chaque classe d'équivalence associe la classe d'équivalence de l'image par f du représentant. Comme f est linéaire, les droites sont des objets invariants par f donc f tilde produit bien une seule image par droites.
+Dans les faits, effectuer une transformation projective, aussi appelée homographie, sur une photographie revient à la considérer sur le plan standard. Puis, une fois l'application faite, on homogénéise les points obtenus selon leur altitude.
+Ainsi, on obtient un point de vue différent de celle de départ.
+Néanmoins, bien que les homographies peuvent être réalisées à la main, il faut automatiser la recherche de la matrice de transformation.
+On définit alors ( on admet le nombre de points dans la base ? et toutes ses propriétés ? OUI ) une base d'un plan projectif comme la donnée de quatre droites trois à trois non coplanaires. On définit ensuite la base duale adaptée de cette base dans \R^3 par  p_1=[v_1],\ p_2=[v_2],\ p_3=[v_3]\ \text{et}\ [v_1+v_2+v_3]=p_4. 
+Celle-ci est calculable facilement en résolvant un système 3-3.
+
+Théorème ( admis ? OUI ) : Soit (p1,p2,p3,p4) et (p′1,p′2,p′3,p′4) deux repères projectifs. Il existe une transformation projective f telle que f(pi)=p′i pour tout i=1,…,4.
+
+
+
+
+( et si l'objet considéré ne possède pas de plan évident sur lequel s'appuyer pour la transformation ? )
